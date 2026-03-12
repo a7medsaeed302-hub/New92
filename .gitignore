@@ -1,0 +1,44 @@
+# ── Secrets & Config ───────────────────────────────
+.env
+
+# ── Runtime Files ──────────────────────────────────
+bot.db
+bot.db-shm
+bot.db-wal
+bot_backup_*.db
+bot.log
+*.log
+
+# ── Python ─────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Virtual Environments ────────────────────────────
+venv/
+.venv/
+env/
+.env/
+
+# ── IDE ─────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ── Testing ─────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# ── Docker ──────────────────────────────────────────
+*.override.yml
